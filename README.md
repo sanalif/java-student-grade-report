@@ -1,18 +1,46 @@
-## Getting Started
+# Java student grade report
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+Interactive Java coursework exercise that averages course marks, maps them to a sample GPA and prints an academic report.
 
-## Folder Structure
+## Origin and attribution
 
-The workspace contains two folders by default, where:
+Local documentation draft for `sanalif/105223004_THT2_PrakPBO`. The original repository name and existing source authorship are retained. This repository is preserved as an educational Java/PBO assignment, not presented as a production system. The identifier in the original repository name is retained for traceability; no new authorship claim is made.
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+## Features
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+- Student identity, age and course-count input
+- Average mark to fixed GPA band mapping
+- Conditional academic notices
+- Random academic queue number
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+## Technology and requirements
 
-## Dependency Management
+- JDK with javac and java; exact version not declared
+- Java Standard Library only; no third-party imports found
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+## Installation and run status
+
+No installation or run procedure has been verified for this snapshot. Executable setup commands are intentionally withheld from this draft. Review the requirements and known limitations first; an isolated build or preview is needed before publishing a tested procedure.
+
+## Known limitations and compile obstacles
+
+Zero courses produces a NaN average; course counts, mark ranges and nonnumeric input need validation. A compiled class is committed and should not replace rebuilding reviewed source.
+
+## Source guide
+
+- `.vscode/settings.json`
+- `README.md`
+- `src/Mahasiswa.java`
+
+## Inspection evidence
+
+- `src/Mahasiswa.java:5`
+- `src/Mahasiswa.java:27`
+- `.vscode/settings.json:2`
+
+## Scope and licensing
+
+Only the downloaded default branch (`main`) was inspected, not repository history. No source or remote GitHub changes were made. No license file was found in the collected snapshot; this draft does not select a license or grant reuse rights. Runtime remains untested.
+## Repository identity
+
+Current repository: `sanalif/java-student-grade-report`. Original repository identifier: `105223004_THT2_PrakPBO`. The original coursework context and contribution history are retained.
